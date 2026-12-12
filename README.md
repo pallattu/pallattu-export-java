@@ -14,7 +14,7 @@ Adopt only the artifact you need:
 
 ## Maven & Gradle Coordinates
 
-Artifacts (`0.1.0`) are published to [GitHub Packages](https://github.com/jacob-git/pallattu-export-java/packages) and attached to [GitHub Releases](https://github.com/jacob-git/pallattu-export-java/releases), and work natively in both Maven and Gradle (`mavenLocal()` also works after `./mvnw -B install`). Maven Central publishing profile (`-Prelease,central`) is configured in `pom.xml`.
+Artifacts (`0.1.0`) are published to [GitHub Packages](https://github.com/pallattu/pallattu-export-java/packages) and attached to [GitHub Releases](https://github.com/pallattu/pallattu-export-java/releases), and work natively in both Maven and Gradle (`mavenLocal()` also works after `./mvnw -B install`). Maven Central publishing profile (`-Prelease,central`) is configured in `pom.xml`.
 
 ### Maven (`pom.xml`)
 
@@ -22,7 +22,7 @@ Artifacts (`0.1.0`) are published to [GitHub Packages](https://github.com/jacob-
 <repositories>
   <repository>
     <id>github</id>
-    <url>https://maven.pkg.github.com/jacob-git/pallattu-export-java</url>
+    <url>https://maven.pkg.github.com/pallattu/pallattu-export-java</url>
   </repository>
 </repositories>
 
@@ -47,7 +47,7 @@ Artifacts (`0.1.0`) are published to [GitHub Packages](https://github.com/jacob-
 repositories {
   mavenCentral()
   maven {
-    url = uri("https://maven.pkg.github.com/jacob-git/pallattu-export-java")
+    url = uri("https://maven.pkg.github.com/pallattu/pallattu-export-java")
   }
   // mavenLocal() // Uncomment when testing local ./mvnw install builds
 }
@@ -64,7 +64,7 @@ dependencies {
 repositories {
   mavenCentral()
   maven {
-    url = uri('https://maven.pkg.github.com/jacob-git/pallattu-export-java')
+    url = uri('https://maven.pkg.github.com/pallattu/pallattu-export-java')
   }
   // mavenLocal() // Uncomment when testing local ./mvnw install builds
 }
@@ -180,7 +180,7 @@ public class WeeklyReportScheduler {
 
 ## API Documentation (Javadoc)
 
-Aggregated Javadocs across all modules are published to [https://jacob-git.github.io/pallattu-export-java/](https://jacob-git.github.io/pallattu-export-java/).
+Aggregated Javadocs across all modules are published to [https://pallattu.github.io/pallattu-export-java/](https://pallattu.github.io/pallattu-export-java/).
 
 To generate aggregated Javadocs locally under `target/reports/apidocs/`:
 

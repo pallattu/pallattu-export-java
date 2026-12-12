@@ -11,7 +11,7 @@
 
   <name>Pallattu Export for Java</name>
   <description>Zero-dependency Java PPTX and PDF document generation and corporate PPTX template filling sharing the Pallattu ExportDocument v1 contract.</description>
-  <url>https://github.com/jacob-git/pallattu-export-java</url>
+  <url>https://github.com/pallattu/pallattu-export-java</url>
 
   <licenses>
     <license>
@@ -21,9 +21,9 @@
   </licenses>
 
   <scm>
-    <connection>scm:git:https://github.com/jacob-git/pallattu-export-java.git</connection>
-    <developerConnection>scm:git:ssh://git@github.com:jacob-git/pallattu-export-java.git</developerConnection>
-    <url>https://github.com/jacob-git/pallattu-export-java</url>
+    <connection>scm:git:https://github.com/pallattu/pallattu-export-java.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com:pallattu/pallattu-export-java.git</developerConnection>
+    <url>https://github.com/pallattu/pallattu-export-java</url>
   </scm>
 
   <developers>
@@ -178,7 +178,7 @@
     <repository>
       <id>github</id>
       <name>GitHub Packages</name>
-      <url>https://maven.pkg.github.com/jacob-git/pallattu-export-java</url>
+      <url>https://maven.pkg.github.com/pallattu/pallattu-export-java</url>
     </repository>
   </distributionManagement>
 </project>
