@@ -18,3 +18,16 @@ Multi-module Java companion to `@pallattu/export`, sharing the `ExportDocument` 
   - Implemented pure-JDK RFC 8259 parser/serializer (`SimpleJson`) and `ExportDocumentJson` (`serialize`, `parse`, `parseOrThrow`, `parseTemplate`) with exact schema field-path validation, credential checks, and base64 image media encoding (`ExportDocumentJsonTest`).
   - Implemented `ExportTemplate` and `ExportTemplateRenderer` (`resolvePath`, `interpolate`, `render`, `renderFromJson`) supporting `{{placeholders}}`, `MissingPlaceholderPolicy`, `when` / `!when` conditionals, `repeatFor` / `itemAs` with `$index`/`$number`, and `rowsBinding`/`totalsBinding`/`itemsBinding`/`sourceBinding` (`ExportTemplateRendererTest`, end-to-end tests in `PdfExporterTest` and `PptxExporterTest`).
   - Configured source and Javadoc JAR packaging (`-Prelease` profile) and GitHub Actions tag release workflow (`.github/workflows/release.yml`) plus Spring Boot REST and `@Scheduled` integration examples in [README.md](README.md).
+
+## Legal, Privacy, Security, and Release Governance
+
+Cross-reference central standards and draft templates in `pallattu/pallattu-governance` (private repository).
+
+- [ ] **`J5` [P1] Add `SECURITY.md` with untrusted input and parser boundaries**
+  - Add root `SECURITY.md` based on `pallattu/pallattu-governance/templates/SECURITY-DISCLOSURE-TEMPLATE.md` documenting private vulnerability reporting and security boundaries for untrusted `.pptx` / XML / ZIP template inputs (XXE prevention, zip-slip, zip-bomb size limits, and `ExportDocumentValidator` credential-scan limitations).
+- [ ] **`J6` [P1] Document warranty/liability boundaries and caller data-handling responsibilities**
+  - Update `README.md` to clarify personal noncommercial MIT status, caller responsibility for confidential or regulated document content, and that credential scanning is defense-in-depth (not a DLP guarantee).
+- [ ] **`J7` [P2] Add `THIRD_PARTY_NOTICES.md` and Maven POM license metadata verification**
+  - Confirm MIT `LICENSE`, `Copyright (c) 2026 Jacob George`, and Maven `<licenses>` / `<developers>` metadata for `dev.pallattu` releases.
+- [ ] **`J8` [P2] Complete governance release checklist before Maven Central publication**
+  - Run `pallattu/pallattu-governance/RELEASE-CHECKLIST.md` prior to tagging and publishing release JARs.
