@@ -202,3 +202,10 @@ See [BACKLOG.md](BACKLOG.md) for current implementation status (`J1` through `J4
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Disclaimers and caller responsibilities
+
+Pallattu Export for Java is a personal, noncommercial open-source library operated by Jacob George (not a registered legal entity), licensed under MIT and provided **"AS IS"** without warranty or SLA.
+
+- Callers are responsible for protecting confidential or regulated data inside generated documents and enforcing file-size and XML/ZIP parsing safeguards when accepting untrusted `.pptx` templates.
+- Credential scanning in `ExportDocumentValidator` is a defense-in-depth helper, not a complete data-loss prevention guarantee.

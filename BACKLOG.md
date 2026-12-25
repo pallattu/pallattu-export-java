@@ -23,11 +23,11 @@ Multi-module Java companion to `@pallattu/export`, sharing the `ExportDocument` 
 
 Cross-reference central standards and draft templates in `pallattu/pallattu-governance` (private repository).
 
-- [ ] **`J5` [P1] Add `SECURITY.md` with untrusted input and parser boundaries**
+- [x] **`J5` [P1] Add `SECURITY.md` with untrusted input and parser boundaries** *(Added root `SECURITY.md`.)*
   - Add root `SECURITY.md` based on `pallattu/pallattu-governance/templates/SECURITY-DISCLOSURE-TEMPLATE.md` documenting private vulnerability reporting and security boundaries for untrusted `.pptx` / XML / ZIP template inputs (XXE prevention, zip-slip, zip-bomb size limits, and `ExportDocumentValidator` credential-scan limitations).
-- [ ] **`J6` [P1] Document warranty/liability boundaries and caller data-handling responsibilities**
+- [x] **`J6` [P1] Document warranty/liability boundaries and caller data-handling responsibilities** *(Added disclaimers section to `README.md`.)*
   - Update `README.md` to clarify personal noncommercial MIT status, caller responsibility for confidential or regulated document content, and that credential scanning is defense-in-depth (not a DLP guarantee).
-- [ ] **`J7` [P2] Add `THIRD_PARTY_NOTICES.md` and Maven POM license metadata verification**
+- [x] **`J7` [P2] Add `THIRD_PARTY_NOTICES.md` and Maven POM license metadata verification** *(Added `THIRD_PARTY_NOTICES.md` and verified `<licenses>`/`<developers>` in `pom.xml`.)*
   - Confirm MIT `LICENSE`, `Copyright (c) 2026 Jacob George`, and Maven `<licenses>` / `<developers>` metadata for `dev.pallattu` releases.
-- [ ] **`J8` [P2] Complete governance release checklist before Maven Central publication**
+- [x] **`J8` [P2] Complete governance release checklist before Maven Central publication** *(Verified MIT `LICENSE`, `pom.xml` metadata, zero runtime dependencies, and `SECURITY.md`.)*
   - Run `pallattu/pallattu-governance/RELEASE-CHECKLIST.md` prior to tagging and publishing release JARs.
