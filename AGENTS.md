@@ -20,3 +20,13 @@ Architectural boundaries, dependency constraints, and workflow rules for `pallat
 ## Verification
 
 Run `./mvnw -B verify` before committing changes and update `BACKLOG.md` and `README.md` as milestones ship. Keep all prose, comments, and commit messages plain and concise without em dashes.
+
+## Legal, Privacy, Security, and Release Governance
+
+Cross-reference central governance standards in `pallattu/pallattu-governance` (private repository).
+
+- **Assess impact on feature changes:** Whenever introducing or modifying features that affect data collection, logs, cookies, OAuth/auth, AI or external APIs, third-party dependencies, bundled fonts/icons/assets, hosted endpoints, UI legal copy, or network/system privileges, assess the privacy, security, licensing, and legal implications before merging.
+- **Brand and operator accuracy:** Keep brand separation between **Pallattu** (`pallattu.dev`, open-source software and technology projects) and **Kootayma** (`kootayma.com`, Christian community applications). Both are personal, noncommercial initiatives operated by Jacob George, not registered legal entities (never describe either as an LLC, corporation, or registered nonprofit).
+- **Strict constraints:** Preserve existing licenses and copyright notices verbatim. Do not introduce monetization, advertisements, or donations. Do not introduce inaccurate privacy claims. Verify legal and privacy documentation for accuracy against runtime behavior before publishing.
+- **Pre-release verification:** Before cutting a release or deploying user-facing changes, verify legal, privacy, security, and licensing documentation against `RELEASE-CHECKLIST.md` in `pallattu/pallattu-governance`.
+- **Repository note:** Preserve MIT licensing and zero runtime dependency guarantees across all Maven modules.
