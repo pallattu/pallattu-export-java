@@ -209,3 +209,7 @@ Pallattu Export for Java is a personal, noncommercial open-source library operat
 
 - Callers are responsible for protecting confidential or regulated data inside generated documents and enforcing file-size and XML/ZIP parsing safeguards when accepting untrusted `.pptx` templates.
 - Credential scanning in `ExportDocumentValidator` is a defense-in-depth helper, not a complete data-loss prevention guarantee.
+
+## Accessibility
+
+See the [accessibility statement](ACCESSIBILITY.md) for our accessibility target and how to report barriers.
