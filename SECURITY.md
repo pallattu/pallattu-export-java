@@ -7,7 +7,7 @@ This policy covers:
 - `pallattu-export-core`, `pallattu-pptx`, and `pallattu-pdf` (`dev.pallattu`)
 - `ExportDocumentValidator` and `PptxTemplateFiller`
 
-Support status: This project is maintained as a personal, noncommercial open-source initiative by Jacob George on a best-effort basis with no formal SLA.
+Support status: This project is maintained as a personal, noncommercial open-source initiative under the Pallattu name on a best-effort basis with no formal SLA.
 
 ## Reporting a Vulnerability
 
